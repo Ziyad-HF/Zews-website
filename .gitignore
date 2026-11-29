@@ -8,3 +8,6 @@ _site/
 .sass-cache/
 Gemfile.lock
 node_modules/
+
+# Local API key (copy config.example.js to config.js)
+config.js

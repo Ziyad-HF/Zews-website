@@ -1,4 +1,4 @@
-const API_KEY = "8fcf951ddd2a43229475ee3ca9eb9310";
+const API_KEY = window.ZEWS_CONFIG ? window.ZEWS_CONFIG.NEWS_API_KEY : "";
 const url = "https://newsapi.org/v2/everything?q=";
 
 window.addEventListener("load", () => fetchNews("Egypt"));

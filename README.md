@@ -30,6 +30,7 @@ Zews is a front-end only project. The page loads a default set of articles and r
 .
 ├── index.html       Page markup, navigation, card template and footer
 ├── script.js        API calls, card rendering, category and search handlers
+├── config.example.js  Template for the local config.js that holds your NewsAPI key
 ├── style.css        Site styles
 ├── assets/          Logos
 ├── bootstrap/       Local copy of Bootstrap CSS and JS
@@ -46,7 +47,11 @@ git clone https://github.com/Ziyad-HF/Zews-website.git
 cd Zews-website
 ```
 
-`script.js` defines an `API_KEY` constant used for NewsAPI requests. NewsAPI keys are personal; to run your own copy, create a free key at https://newsapi.org and assign it to that constant.
+The NewsAPI key is not stored in the repository. To run your own copy, create a free key at https://newsapi.org, then copy `config.example.js` to `config.js` and put your key in it. `config.js` is listed in `.gitignore`, so it is never committed.
+
+```bash
+cp config.example.js config.js
+```
 
 ## Usage
 
