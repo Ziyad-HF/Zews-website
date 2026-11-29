@@ -35,6 +35,7 @@ Zews is a front-end only project. The page loads a default set of articles and r
 ├── assets/          Logos
 ├── bootstrap/       Local copy of Bootstrap CSS and JS
 ├── _config.yml      Jekyll configuration
+├── LICENSE          MIT License
 └── README.md
 ```
 
@@ -79,6 +80,10 @@ Articles are retrieved at runtime from NewsAPI. No data is stored in the reposit
 ## Team / credits
 
 - Ziyad ElFayoumy ([@Ziyad-HF](https://github.com/Ziyad-HF))
+
+## License
+
+The code is released under the MIT License. See [LICENSE](LICENSE).
 
 ## Contact
 
